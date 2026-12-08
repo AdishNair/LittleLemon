@@ -20,6 +20,11 @@ POST /auth/users/          Register a user
 POST /auth/token/login/    Obtain a token
 POST /auth/token/logout/   Revoke the current token
 POST /restaurant/api-token-auth/  Alternative token endpoint
+GET  /api-auth/login/      Log in to the browsable API with username and password
+
+To use booking pages in a browser, visit /api-auth/login/, log in with your
+registered username and password, then open /restaurant/booking/tables/.
+PowerShell and other API clients can continue using the token header below.
 
 For authenticated booking requests, send this header:
 Authorization: Token <your-token>

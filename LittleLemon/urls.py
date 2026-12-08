@@ -28,6 +28,7 @@ api_booking_router.register(r'', views.BookingViewSet, basename='api-booking')
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('api-auth/', include('rest_framework.urls')),
     path('restaurant/', include('restaurant.urls')),
     path('restaurant/booking/', include(booking_router.urls)),
     path('api/bookings/', include(api_booking_router.urls)),
